@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs/cache
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# ML model files (private/large)
+model/*.h5
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Private data
+dataset/
+model/*.h5
